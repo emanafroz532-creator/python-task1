@@ -1,0 +1,14 @@
+2026-03-08 22:38:25,197 | INFO | API | Calling create_user
+2026-03-08 22:38:25,203 | DEBUG | API | Input args=('Ali',) kwargs={'role': 'admin'}
+2026-03-08 22:38:25,203 | INFO | API | Access granted for role=admin
+2026-03-08 22:38:25,707 | DEBUG | API | Output result={'status': 'created', 'user': 'Ali'}
+2026-03-08 22:38:25,707 | INFO | API | create_user executed in 0.5100 seconds
+2026-03-08 22:38:25,708 | INFO | API | Calling get_profile
+2026-03-08 22:38:25,710 | DEBUG | API | Input args=(10,) kwargs={'role': 'user'}
+2026-03-08 22:38:25,710 | INFO | API | Access granted for role=user
+2026-03-08 22:38:25,914 | DEBUG | API | Output result={'id': 10, 'profile': 'data'}
+2026-03-08 22:38:25,914 | INFO | API | get_profile executed in 0.2061 seconds
+2026-03-08 22:38:25,915 | INFO | API | Calling delete_user
+2026-03-08 22:38:25,917 | DEBUG | API | Input args=(10,) kwargs={'role': 'guest'}
+2026-03-08 22:38:25,917 | WARNING | API | Access denied for delete_user | required=admin provided=guest
+2026-03-08 22:38:25,920 | ERROR | API | User does not have required role

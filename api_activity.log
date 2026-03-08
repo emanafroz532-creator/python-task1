@@ -1,0 +1,100 @@
+2026-03-08 22:23:16,793 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:23:16,797 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:23:16,798 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:23:17,300 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:23:17,300 | INFO | api.middleware | create_user executed in 0.5078 seconds
+2026-03-08 22:23:17,301 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:23:17,303 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:23:17,309 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:23:17,511 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:23:17,511 | INFO | api.middleware | get_profile executed in 0.2096 seconds
+2026-03-08 22:23:17,513 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:23:17,515 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:23:17,515 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:23:17,518 | ERROR | api.middleware | User does not have required role
+2026-03-08 22:30:41,610 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:30:41,615 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:30:41,615 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:30:42,122 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:30:42,122 | INFO | api.middleware | create_user executed in 0.5117 seconds
+2026-03-08 22:30:42,127 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:30:42,146 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:30:42,146 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:30:42,355 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:30:42,355 | INFO | api.middleware | get_profile executed in 0.2282 seconds
+2026-03-08 22:30:42,357 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:30:42,360 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:30:42,360 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:30:42,364 | DEBUG | api.middleware | Output result: User does not have required role
+2026-03-08 22:30:42,364 | INFO | api.middleware | delete_user executed in 0.0070 seconds
+2026-03-08 22:31:15,541 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:31:15,550 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:31:15,550 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:31:16,057 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:31:16,057 | INFO | api.middleware | create_user executed in 0.5159 seconds
+2026-03-08 22:31:16,060 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:31:16,066 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:31:16,067 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:31:16,284 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:31:16,284 | INFO | api.middleware | get_profile executed in 0.2240 seconds
+2026-03-08 22:31:16,288 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:31:16,298 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:31:16,299 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:31:16,312 | ERROR | api.middleware | User does not have required role
+2026-03-08 22:31:24,547 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:31:24,555 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:31:24,556 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:31:25,067 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:31:25,067 | INFO | api.middleware | create_user executed in 0.5204 seconds
+2026-03-08 22:31:25,075 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:31:25,087 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:31:25,087 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:31:25,304 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:31:25,304 | INFO | api.middleware | get_profile executed in 0.2283 seconds
+2026-03-08 22:31:25,309 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:31:25,325 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:31:25,325 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:31:25,334 | ERROR | api.middleware | User does not have required role
+2026-03-08 22:31:53,833 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:31:53,841 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:31:53,843 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:31:54,353 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:31:54,353 | INFO | api.middleware | create_user executed in 0.5195 seconds
+2026-03-08 22:31:54,366 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:31:54,385 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:31:54,385 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:31:54,600 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:31:54,600 | INFO | api.middleware | get_profile executed in 0.2346 seconds
+2026-03-08 22:31:54,607 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:31:54,623 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:31:54,625 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:31:54,636 | ERROR | api.middleware | User does not have required role
+2026-03-08 22:32:57,009 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:32:57,023 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:32:57,024 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:32:57,544 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:32:57,544 | INFO | api.middleware | create_user executed in 0.5352 seconds
+2026-03-08 22:32:57,553 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:32:57,572 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:32:57,573 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:32:57,794 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:32:57,794 | INFO | api.middleware | get_profile executed in 0.2403 seconds
+2026-03-08 22:32:57,804 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:32:57,821 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'admin'}
+2026-03-08 22:32:57,821 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:32:58,139 | DEBUG | api.middleware | Output result: {'status': 'user deleted', 'user_id': 101}
+2026-03-08 22:32:58,139 | INFO | api.middleware | delete_user executed in 0.3355 seconds
+2026-03-08 22:33:31,788 | INFO | api.middleware | Calling function: create_user
+2026-03-08 22:33:31,802 | DEBUG | api.middleware | Input args: ('Ali',), kwargs: {'role': 'admin'}
+2026-03-08 22:33:31,803 | INFO | api.middleware | Access granted for role: admin
+2026-03-08 22:33:32,318 | DEBUG | api.middleware | Output result: {'status': 'user created', 'username': 'Ali'}
+2026-03-08 22:33:32,318 | INFO | api.middleware | create_user executed in 0.5297 seconds
+2026-03-08 22:33:32,362 | INFO | api.middleware | Calling function: get_profile
+2026-03-08 22:33:32,393 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'user'}
+2026-03-08 22:33:32,393 | INFO | api.middleware | Access granted for role: user
+2026-03-08 22:33:32,609 | DEBUG | api.middleware | Output result: {'user_id': 101, 'profile': 'sample data'}
+2026-03-08 22:33:32,609 | INFO | api.middleware | get_profile executed in 0.2474 seconds
+2026-03-08 22:33:32,623 | INFO | api.middleware | Calling function: delete_user
+2026-03-08 22:33:32,646 | DEBUG | api.middleware | Input args: (101,), kwargs: {'role': 'guest'}
+2026-03-08 22:33:32,647 | WARNING | api.middleware | Access denied for delete_user. Required role: admin, provided: guest
+2026-03-08 22:33:32,673 | ERROR | api.middleware | User does not have required role

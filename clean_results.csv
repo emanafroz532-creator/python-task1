@@ -1,0 +1,13 @@
+RollNo,Name,Marks,Grade,Status,Category
+101,Raj Sharma,85.0,A,PASS,class_9A
+102,Priya Singh,92.0,A,PASS,class_9A
+104,Neha Gupta,45.0,D,PASS,class_9A
+105,Rahul Verma,0.0,C,FAIL,class_9A
+201,Sneha Reddy,78.0,B,PASS,class_9B
+202,Vikram Patel,88.0,A,PASS,class_9B
+203,Anjali Mehta,91.0,A,PASS,class_9B
+204,Karan Singh,35.0,F,FAIL,class_9B
+205,Pooja Sharma,62.0,C,PASS,class_9B
+301,Rohan Das,95.0,A,PASS,class_9C
+302,Isha Jain,82.0,B,PASS,class_9C
+304,Divya Nair,58.0,C,PASS,class_9C
